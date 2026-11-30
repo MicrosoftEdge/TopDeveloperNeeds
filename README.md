@@ -95,7 +95,7 @@ In addition, you can provide the following optional fields:
 
    * `npm run bump`
 
-     This updates to the most recent version of web-features, BCD, and playwright, as well as other dependencies.
+     This updates web-features to its next release and other dependencies within their declared version ranges.
 
 1. To update the computed feature data file:
 
