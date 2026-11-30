@@ -98,60 +98,62 @@ async function getTest262Results(test262FeatureName, date) {
 
 async function getWPTResults(wptURL, sha) {
   const scrapingBrowser = await playwright.chromium.launch({ headless: true });
-  const context = await scrapingBrowser.newContext();
-  const page = await context.newPage();
-
-  // Creating the right WPT results URL, targeting the right SHA.
-  const wptUrl = new URL(wptURL);
-  wptUrl.searchParams.set("sha", sha);
-
-  // Go to the page.
-  await page.goto(wptUrl.toString());
-
-  // Wait for the results to be completely loaded.
-  // In particular, wait for the text "Subtest Total" to appear in the table.
   try {
-    await page.waitForSelector("td code:has-text('Subtest Total')");
-  } catch (e) {
-    // Not all tests have results for all SHAs. Some tests might be 
-    // newer than the SHA we're trying to get results for.
-    const emptyResult = { sha };
-    for (const browserName of BROWSERS) {
-      emptyResult[browserName] = null;
+    const context = await scrapingBrowser.newContext();
+    const page = await context.newPage();
+
+    // Creating the right WPT results URL, targeting the right SHA.
+    const wptUrl = new URL(wptURL);
+    wptUrl.searchParams.set("sha", sha);
+
+    // Go to the page.
+    await page.goto(wptUrl.toString());
+
+    // Wait for the results to be completely loaded.
+    // In particular, wait for the text "Subtest Total" to appear in the table.
+    try {
+      await page.waitForSelector("td code:has-text('Subtest Total')");
+    } catch (e) {
+      // Not all tests have results for all SHAs. Some tests might be
+      // newer than the SHA we're trying to get results for.
+      const emptyResult = { sha };
+      for (const browserName of BROWSERS) {
+        emptyResult[browserName] = null;
+      }
+      return emptyResult;
     }
-    return emptyResult;
+
+    // Get the list of browsers on that page.
+    // The list is in the first thead>tr of the page.
+    // Each browser is represented by a th which contains a web component
+    // in a shadow root.
+    const tableHeaderTexts = await page.locator('test-run div div').allTextContents();
+    const browsers = tableHeaderTexts
+      .map(t => t.toLowerCase().trim())
+      .map(t => {
+        const browser = BROWSERS.find(b => t.includes(b));
+        return browser;
+      })
+      .filter(t => !!t && t.length > 0);
+
+    // Get the test result data from the page.
+    // They're in the last tr with class totals-row.
+    // Each td contains the number of test passes vs. total.
+    const resultTexts = await page.locator('.totals-row .numbers span').allTextContents();
+
+    const wptResults = { sha };
+
+    for (let i = 0; i < browsers.length; i++) {
+      const browserName = browsers[i];
+      const result = resultTexts[i];
+      const [passed, total] = result.split(" / ");
+      wptResults[browserName] = [parseInt(passed, 10), parseInt(total, 10)];
+    }
+
+    return wptResults;
+  } finally {
+    await scrapingBrowser.close();
   }
-
-  // Get the list of browsers on that page.
-  // The list is in the first thead>tr of the page.
-  // Each browser is represented by a th which contains a web component
-  // in a shadow root.
-  const tableHeaderTexts = await page.locator('test-run div div').allTextContents();
-  const browsers = tableHeaderTexts
-    .map(t => t.toLowerCase().trim())
-    .map(t => {
-      const browser = BROWSERS.find(b => t.includes(b));
-      return browser;
-    })
-    .filter(t => !!t && t.length > 0);
-
-  // Get the test result data from the page.
-  // They're in the last tr with class totals-row.
-  // Each td contains the number of test passes vs. total.
-  const resultTexts = await page.locator('.totals-row .numbers span').allTextContents();
-
-  const wptResults = { sha };
-
-  for (let i = 0; i < browsers.length; i++) {
-    const browserName = browsers[i];
-    const result = resultTexts[i];
-    const [passed, total] = result.split(" / ");
-    wptResults[browserName] = [parseInt(passed, 10), parseInt(total, 10)];
-  }
-
-  await scrapingBrowser.close();
-
-  return wptResults;
 }
 
 // Get the latest WPT or TEST262 results, for each feature, given the WPT path.
