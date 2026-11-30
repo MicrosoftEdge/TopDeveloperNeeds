@@ -2,7 +2,7 @@
   "type": "module",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
-    "@mdn/browser-compat-data": "^7.3.17",
+    "@mdn/browser-compat-data": "^8.1.11",
     "copyfiles": "^2.4.1",
     "playwright": "^1.65.1",
     "rimraf": "^6.1.4",
