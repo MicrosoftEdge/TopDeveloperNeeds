@@ -9,7 +9,8 @@ on:
 jobs:
   build:
     name: Generate & build dashboard
-    runs-on: ubuntu-latest
+    # Keep a Playwright-supported image instead of the moving ubuntu-latest.
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
 
