@@ -31392,5 +31392,480 @@
         4559
       ]
     }
+  },
+  "2026-12-03": {
+    "sizes-auto": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        146,
+        157
+      ],
+      "edge": [
+        147,
+        157
+      ],
+      "firefox": [
+        143,
+        157
+      ],
+      "safari": [
+        142,
+        157
+      ]
+    },
+    "calc-size-and-interpolate-size": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        4234,
+        4252
+      ],
+      "edge": [
+        4234,
+        4252
+      ],
+      "firefox": [
+        987,
+        4252
+      ],
+      "safari": [
+        1201,
+        4252
+      ]
+    },
+    "core-web-vitals--cls-and-loaf": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        249,
+        297
+      ],
+      "edge": [
+        249,
+        297
+      ],
+      "firefox": [
+        2,
+        182
+      ],
+      "safari": [
+        2,
+        182
+      ]
+    },
+    "corner-shape": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        1072,
+        1304
+      ],
+      "edge": [
+        1074,
+        1304
+      ],
+      "firefox": [
+        154,
+        1304
+      ],
+      "safari": [
+        155,
+        1304
+      ]
+    },
+    "css-modules": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        60,
+        60
+      ],
+      "edge": [
+        60,
+        60
+      ],
+      "firefox": [
+        60,
+        60
+      ],
+      "safari": [
+        5,
+        43
+      ]
+    },
+    "customizable-select": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        355,
+        422
+      ],
+      "edge": [
+        354,
+        422
+      ],
+      "firefox": [
+        139,
+        422
+      ],
+      "safari": [
+        188,
+        415
+      ]
+    },
+    "customized-built-in-elements": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        709,
+        717
+      ],
+      "edge": [
+        709,
+        717
+      ],
+      "firefox": [
+        717,
+        717
+      ],
+      "safari": [
+        168,
+        717
+      ]
+    },
+    "decorators": {
+      "chrome": [
+        7,
+        31
+      ],
+      "edge": [
+        7,
+        31
+      ],
+      "firefox": [
+        7,
+        31
+      ],
+      "safari": [
+        7,
+        31
+      ]
+    },
+    "fedcm": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        131,
+        189
+      ],
+      "edge": [
+        131,
+        189
+      ],
+      "firefox": [
+        5,
+        182
+      ],
+      "safari": [
+        2,
+        183
+      ]
+    },
+    "field-sizing": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        95,
+        95
+      ],
+      "edge": [
+        95,
+        95
+      ],
+      "firefox": [
+        94,
+        95
+      ],
+      "safari": [
+        95,
+        95
+      ]
+    },
+    "intersection-observer-v2": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        59,
+        91
+      ],
+      "edge": [
+        58,
+        91
+      ],
+      "firefox": [
+        17,
+        92
+      ],
+      "safari": [
+        17,
+        92
+      ]
+    },
+    "jpegxl": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        69,
+        70
+      ],
+      "edge": [
+        3,
+        70
+      ],
+      "firefox": [
+        69,
+        70
+      ],
+      "safari": [
+        39,
+        70
+      ]
+    },
+    "justify-self-block": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        373,
+        373
+      ],
+      "edge": [
+        373,
+        373
+      ],
+      "firefox": [
+        111,
+        373
+      ],
+      "safari": [
+        111,
+        373
+      ]
+    },
+    "move-before": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        196,
+        202
+      ],
+      "edge": [
+        196,
+        202
+      ],
+      "firefox": [
+        195,
+        208
+      ],
+      "safari": [
+        16,
+        208
+      ]
+    },
+    "reading-flow": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        103,
+        174
+      ],
+      "edge": [
+        103,
+        174
+      ],
+      "firefox": [
+        30,
+        174
+      ],
+      "safari": [
+        22,
+        174
+      ]
+    },
+    "requestidlecallback": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        57,
+        59
+      ],
+      "edge": [
+        57,
+        59
+      ],
+      "firefox": [
+        58,
+        59
+      ],
+      "safari": [
+        10,
+        63
+      ]
+    },
+    "scheduler": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        343,
+        343
+      ],
+      "edge": [
+        343,
+        343
+      ],
+      "firefox": [
+        341,
+        343
+      ],
+      "safari": [
+        2,
+        239
+      ]
+    },
+    "sibling-count": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        148,
+        152
+      ],
+      "edge": [
+        148,
+        152
+      ],
+      "firefox": [
+        121,
+        152
+      ],
+      "safari": [
+        121,
+        152
+      ]
+    },
+    "speculation-rules": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        530,
+        768
+      ],
+      "edge": [
+        631,
+        748
+      ],
+      "firefox": [
+        3,
+        583
+      ],
+      "safari": [
+        112,
+        702
+      ]
+    },
+    "temporal": {
+      "chrome": [
+        6753,
+        6761
+      ],
+      "edge": [
+        6753,
+        6761
+      ],
+      "firefox": [
+        6753,
+        6761
+      ],
+      "safari": [
+        6744,
+        6761
+      ]
+    },
+    "text-wrap-pretty": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        14,
+        14
+      ],
+      "edge": [
+        14,
+        14
+      ],
+      "firefox": [
+        2,
+        14
+      ],
+      "safari": [
+        14,
+        14
+      ]
+    },
+    "trusted-types": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        3639,
+        3764
+      ],
+      "edge": [
+        3637,
+        3763
+      ],
+      "firefox": [
+        3731,
+        3765
+      ],
+      "safari": [
+        3599,
+        3762
+      ]
+    },
+    "virtual-keyboard": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        43,
+        43
+      ],
+      "edge": [
+        43,
+        43
+      ],
+      "firefox": [
+        15,
+        43
+      ],
+      "safari": [
+        15,
+        43
+      ]
+    },
+    "web-bluetooth": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        24,
+        380
+      ],
+      "edge": [
+        143,
+        381
+      ],
+      "firefox": [
+        24,
+        380
+      ],
+      "safari": [
+        24,
+        380
+      ]
+    },
+    "webdriver-bidi": {
+      "sha": "6bb79b12e9",
+      "chrome": [
+        6225,
+        6667
+      ],
+      "edge": [
+        6423,
+        6655
+      ],
+      "firefox": [
+        5829,
+        6643
+      ],
+      "safari": [
+        0,
+        4526
+      ]
+    }
   }
 }
