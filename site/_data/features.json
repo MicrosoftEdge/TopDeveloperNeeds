@@ -112,7 +112,7 @@
       "chrome": "139",
       "edge": "139",
       "firefox": false,
-      "safari": false
+      "safari": "27.3"
     },
     "wpt": "/results/css/css-borders/corner-shape",
     "wptURL": "https://wpt.fyi/results/css/css-borders/corner-shape?label=stable&label=master&q="
@@ -374,7 +374,7 @@
       "chrome": "130",
       "edge": "130",
       "firefox": false,
-      "safari": false
+      "safari": "27.3"
     },
     "wpt": "/results/css/css-align/blocks?q=justify-self%7Cjustify-items",
     "wptURL": "https://wpt.fyi/results/css/css-align/blocks?q=justify-self%7Cjustify-items&label=stable&label=master"
@@ -547,7 +547,7 @@
       "chrome": "109",
       "edge": "109",
       "firefox": false,
-      "safari": false
+      "safari": "27.3"
     },
     "wpt": "/results/?q=feature:speculation-rules",
     "wptURL": "https://wpt.fyi/results/?q=feature%3Aspeculation-rules&label=stable&label=master"
@@ -577,7 +577,7 @@
       "chrome": "144",
       "edge": "144",
       "firefox": "139",
-      "safari": false
+      "safari": "27.3"
     },
     "test262": "Temporal"
   },
